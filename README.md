@@ -17,7 +17,7 @@
 - 🐍 Building my foundation in **Python** and advancing through **C++ & DSA**
 - 📊 Passionate about **Machine Learning** and building real-world data-driven applications
 - 🌱 Currently exploring **Data Structures, Algorithms & System Design**
-- 🤝 Looking to make my **first open source contributions** through **GSSoC 2026**
+- 🤝 Looking to make my **first open source contributions** 
 - 💬 Ask me about Python, DSA, or anything Data Science!
 
 ---
@@ -35,11 +35,7 @@
 
 ---
 
-### 🚀 GirlScript Summer of Code 2026
 
-> I'm participating in **GSSoC 2026** as a contributor — this is where my open source journey begins.  
-> I'm actively looking for beginner-friendly issues in **Python, Data Science, and DSA** projects.  
-> If you're a mentor or maintainer — I'm ready to learn fast and contribute meaningfully! 💪
 
 ---
 
